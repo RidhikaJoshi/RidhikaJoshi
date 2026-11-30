@@ -10,6 +10,18 @@ I work with Python, PySpark, Apache Kafka, Databricks, and Apache Airflow, desig
 
 Beyond data engineering, I enjoy building backend services and full-stack applications, exploring distributed systems, cloud technologies, and system design.</span>
 
+# 🚀 What I Do
+
+- Build scalable and fault-tolerant data ingestion pipelines.
+
+- Automate high-volume data operations using Python and Databricks.
+
+- Work with distributed data processing and streaming technologies.
+
+- Develop backend services and cloud-powered applications.
+
+- Explore system design, performance optimization, and reliable architectures.
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ridhikajoshi&label=Profile%20views&color=0e75b6&style=flat" alt="ridhikajoshi" /> </p>
 
 - 📝 I write articles on [https://medium.com/@ridhikasmrh](https://medium.com/@ridhikasmrh)
