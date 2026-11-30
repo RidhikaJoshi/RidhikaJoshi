@@ -26,7 +26,7 @@ Beyond development, I actively engage in competitive programming and problem-sol
 
 | <h3>Name</h3> | <h3>Github Repo</h3> | <h3>Techstack</h3> | <h3>Domain</h3> | <h3>Live</h3> | 
 |-----------|-----------|-----------|-----------|-----------|
-| PortFolio | [Code](https://github.com/RidhikaJoshi/Portfolio-Latest) | ```NextJs``` ```TypeScript``` ```TailwindCSS``` ```ShadCN UI``` | ```Frontend```| [Website](https://ridhikajoshi.vercel.app/) |
+| PortFolio | [Code](https://github.com/RidhikaJoshi/RidhikaJoshi-Portfolio) | ```NextJs``` ```TypeScript``` ```TailwindCSS``` ```ShadCN UI``` | ```Frontend```| [Website](https://ridhika-joshi-portfolio.vercel.app/) |
 | VideoTweets | [Code](https://github.com/RidhikaJoshi/VideoTweets) | ```NodeJs``` ```ExpressJs``` ```MongoDb``` ```Docker``` ```Redis```| ```Backend```|  [Documentation](https://documenter.getpostman.com/view/18992770/2sA2xpR8nu) |
 | BlogSphere | [Code](https://github.com/RidhikaJoshi/Blog) | ```Appwrite``` ```React``` ```TailwindCSS``` ```AWS S3``` ```Cloudfront```| ```Frontend```|  [Website](https://blog-kappa-ruby.vercel.app/) |
 | CollabSphere | [Code](https://github.com/RidhikaJoshi/CollabSphere) | ```NextJs``` ```TypeScript``` ```TailwindCSS``` ```Node.js``` ```Express.js``` ```PostgreSQL``` ```WebSockets``` ```AWS EC2``` ```Nginx``` | ```Full Stack```|  [Website](https://collabsphere-frontend.vercel.app/) |
