@@ -4,11 +4,11 @@
 <img width="1400" height="350" alt="image" src="https://github.com/user-attachments/assets/3d9d2f74-3a41-4569-a04a-f4c275f3549d" />
 
 
-<span align="left">I'm a passionate and detail-oriented Software Developer with a strong foundation in full-stack web development. I hold a B.Tech degree in Computer Science and Engineering, and I specialize in building scalable, performant, and user-centric applications using modern technologies. 
+<span align="left">I'm a Systems Engineer at Tata Consultancy Services (TCS), passionate about building scalable data systems and reliable backend solutions.
 
-My tech stack includes React.js, Next.js, Node.js, TypeScript, MongoDB, PostgreSQL, Docker, and AWS. I’ve built and deployed several real-world projects—from a video-sharing platform and blogging website to a real-time collaboration tool—focusing on clean architecture, efficient state management, and smooth user experience.
+I work with Python, PySpark, Apache Kafka, Databricks, and Apache Airflow, designing data ingestion pipelines, automating large-scale data operations, and contributing to enterprise Master Data Management (MDM) modernization.
 
-Beyond development, I actively engage in competitive programming and problem-solving, which helps me write optimized and maintainable code. I'm also passionate about learning new technologies, contributing to open-source, and continuously improving my craft.</span>
+Beyond data engineering, I enjoy building backend services and full-stack applications, exploring distributed systems, cloud technologies, and system design.</span>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ridhikajoshi&label=Profile%20views&color=0e75b6&style=flat" alt="ridhikajoshi" /> </p>
 
